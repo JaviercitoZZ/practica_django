@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Página Atractiva</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        header {
+            background-color: #333;
+            padding: 20px;
+            text-align: center;
+            color: white;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        nav {
+            margin-top: 10px;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-size: 16px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        main {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        h2 {
+            font-size: 24px;
+        }
+
+        p {
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Mi Página Atractiva</h1>
+        <nav>
+            <a href="{% url 'vistaSecundaria' %}">Inicio</a>
+            <a href="#">Acerca de</a>
+            <a href="#">Servicios</a>
+            <a href="#">Contacto</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Contenido principal</h2>
+        <p>
+            Bienvenido a mi página web atractiva y minimalista. Aquí encontrarás información interesante 
+            sobre diversos temas. <a href="#">¡Haz clic aquí!</a>
+        </p>
+
+        <h3>Contenido 1</h3>
+        <p>
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Voluptate sapiente aliquid, 
+            minus consequuntur dolorum fugit eligendi quae? Quidem esse velit vero, possimus, 
+            cum corrupti optio impedit ut inventore neque animi.
+        </p>
+    </main>
+    <a href="{% url 'vistaFutbol' %}">ver siguiiente</a>
+</body>
+</html>
+

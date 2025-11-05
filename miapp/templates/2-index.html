@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Page de Comida</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: #b8df0a3d;
+            color: white;
+            text-align: center;
+            padding: 30px 0;
+        }
+
+        header h1 {
+            margin: 0;
+            border-bottom: 3px solid white;
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: 20px auto;
+            padding: 20px;
+        }
+
+        .card {
+            display: flex;
+            align-items: center;
+            background: #f9f9f9;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .card img {
+            width: 250px;
+            height: auto;
+            border-radius: 8px;
+            margin-right: 20px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            flex: 1;
+        }
+
+        .card h2 {
+            margin: 0;
+            color: #FF3300;
+        }
+
+        .card p {
+            margin: 10px 0;
+        }
+
+        .card a {
+            color: #007BFF;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .card a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            background-color: #b8df0a3d;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+            margin-top: 20px;
+            font-size: 14px;
+        }
+
+        @media (max-width: 700px) {
+            .card {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .card img {
+                margin: 0 0 15px 0;
+                width: 100%;
+                max-width: 400px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Bienvenido a Nuestra<br>Landing Page de Comida</h1>
+    </header>
+
+    <main>
+        <div class="card">
+            <img src="https://acortar.link/lCcVWN" alt="Deporte 1">
+            <div class="card-content">
+                <h2>Deporte 1</h2>
+                <p>Descripción del deporte. Lorem ipsum dolor sit amet consectetur adipisicing elit?</p>
+                <a href="#">Ver más</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://acortar.link/BEBM6P" alt="Deporte 2">
+            <div class="card-content">
+                <h2>Deporte 2</h2>
+                <p>Descripción del deporte. Lorem ipsum dolor sit amet consectetur adipisicing elit?</p>
+                <a href="#">Ver más</a>
+            </div>
+        </div>
+    </main>
+
+    <div style="text-align:center; margin-bottom: 20px;">
+        <a href="{% url 'vistaBasquet' %}">Ver anterior</a>
+    </div>
+
+    <footer>
+        ©️ 2023 Mi Landing Page Compleja
+    </footer>
+</body>
+</html>
